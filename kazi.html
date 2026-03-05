@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Instantes com Amor — Fotografia Afetiva</title>
+  <meta name="description" content="Fotografia instantânea e analógica para eventos e ensaios. Eternize momentos com a Instantes com Amor em Nova Iguaçu e RJ.">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+  
+  <div class="noise-overlay"></div>
+
+  <div class="nav-backdrop" id="navBackdrop"></div>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a class="brand hover-target" href="#home">
+        Instantes<span class="brand-accent">com amor</span>
+      </a>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#portfolio" class="hover-target nav-item">Galeria</a>
+        <a href="#servicos" class="hover-target nav-item">Serviços</a>
+        <a href="#about" class="hover-target nav-item">Nós</a>
+        <a href="#faq" class="hover-target nav-item">Dúvidas</a>
+        <a href="#orcamento" class="btn-nav hover-target nav-item">Reservar Data</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <canvas id="bgCanvas" class="hero-canvas"></canvas>
+      <div class="hero-content container">
+        <p class="hero-pre hover-target reveal-up">Fotografia Analógica & Sentimental</p>
+        <h1 class="hero-title">
+          <span class="line reveal-text">Momentos que</span>
+          <span class="line reveal-text text-serif">você pode <em>tocar</em></span>
+        </h1>
+        <div class="hero-actions reveal-up" style="transition-delay: 0.2s;">
+          <a href="#portfolio" class="btn-primary hover-target">
+            <span>Ver Portfólio</span>
+            <div class="liquid"></div>
+          </a>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        <span>Explore</span>
+        <div class="line"></div>
+      </div>
+    </section>
+
+    <section class="section text-center bg-panel">
+      <div class="container slim">
+        <h2 class="quote-text reveal-up">
+          "Em um mundo de rolagens infinitas, nós entregamos memórias que cabem na palma da sua mão. Únicas. Imperfeitas. Reais."
+        </h2>
+        <div class="signature mt-4 reveal-up" style="transition-delay: 0.2s;">Instantes com Amor</div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section bg-darker">
+      <div class="container">
+        <div class="section-header mb-5 text-center reveal-up">
+          <span class="section-tag">Nossa Arte</span>
+          <h2>Galeria de Afetos</h2>
+          <p class="text-muted mt-3" style="font-size: 0.9rem;">(Role devagar e veja a mágica da revelação acontecer)</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery">
+          <figure class="polaroid hover-target reveal-up" style="--r:-3deg; --d:0s;">
+            <div class="polaroid-tape"></div>
+            <div class="polaroid-inner">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop" alt="Casamento Boho" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="handwritten">O grande dia</span>
+                <span class="meta">Casamento</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="polaroid hover-target reveal-up" style="--r:4deg; --d:0.1s;">
+            <div class="polaroid-tape" style="transform: translateX(-50%) rotate(-4deg);"></div>
+            <div class="polaroid-inner">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1529636798458-92182e66243c?q=80&w=600&auto=format&fit=crop" alt="Ensaio Casal" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="handwritten">Ana & João</span>
+                <span class="meta">Ensaio</span>
+              </figcaption>
+            </div>
+          </figure>
+
+          <figure class="polaroid hover-target reveal-up" style="--r:-2deg; --d:0.2s;">
+            <div class="polaroid-tape" style="transform: translateX(-50%) rotate(2deg);"></div>
+            <div class="polaroid-inner">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1605189309299-02c168a65509?q=80&w=600&auto=format&fit=crop" alt="Aniversário de 15 Anos" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="handwritten">15 Anos</span>
+                <span class="meta">Festa</span>
+              </figcaption>
+            </div>
+          </figure>
+
+           <figure class="polaroid hover-target reveal-up" style="--r:3deg; --d:0.3s;">
+            <div class="polaroid-tape"></div>
+            <div class="polaroid-inner">
+              <div class="img-wrap">
+                <img src="https://images.unsplash.com/photo-1533158326339-7f3cf2404354?q=80&w=600&auto=format&fit=crop" alt="Detalhes Editoriais" loading="lazy">
+              </div>
+              <figcaption>
+                <span class="handwritten">Detalhes</span>
+                <span class="meta">Editorial</span>
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos" class="section">
+      <div class="container text-center">
+        <div class="section-header mb-5 reveal-up">
+          <span class="section-tag">O que fazemos</span>
+          <h2>Nossas Modalidades</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card hover-target reveal-up">
+            <i class="fa-solid fa-rings-wedding service-icon"></i>
+            <h4>Casamentos & Mini Weddings</h4>
+            <p>Registramos os detalhes e a emoção dos convidados, entregando uma lembrança física inesquecível.</p>
+          </div>
+          <div class="service-card hover-target reveal-up" style="transition-delay: 0.1s;">
+            <i class="fa-solid fa-camera-retro service-icon"></i>
+            <h4>Ensaios de Casal</h4>
+            <p>Sessões intimistas, capturando a essência e a conexão de vocês de forma autêntica.</p>
+          </div>
+          <div class="service-card hover-target reveal-up" style="transition-delay: 0.2s;">
+            <i class="fa-solid fa-champagne-glasses service-icon"></i>
+            <h4>Eventos Especiais</h4>
+            <p>15 anos, bodas ou aniversários. Transformamos a sua celebração em arte.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section bg-darker">
+      <div class="container grid-2 align-center">
+        <div class="about-img-stack reveal-left">
+          <div class="photo-frame back"></div>
+          <img src="https://images.unsplash.com/photo-1621621667797-e06afc217fb0?q=80&w=800&auto=format&fit=crop" alt="Kauã e a equipe da Instantes com Amor" class="photo-frame front hover-target">
+        </div>
+        <div class="about-text reveal-right">
+          <span class="section-tag">Quem Somos</span>
+          <h3>Mais que fotógrafos,<br>somos contadores de histórias.</h3>
+          <p>Olá! Somos a alma por trás da <strong>Instantes com Amor</strong>. Como apaixonados por nostalgia, entendemos que cada foto carrega um universo de sentimentos.</p>
+          <p>Com base no Rio de Janeiro e dispostos a ir onde o amor chamar, nossa missão é criar relíquias de família instantâneas. Levamos nossa câmera e nosso olhar para o seu evento, entregando a magia da revelação química na hora.</p>
+          
+          <div class="stats-grid mt-4">
+            <div class="stat">
+              <span class="num">500+</span>
+              <span class="label">Histórias Reveladas</span>
+            </div>
+            <div class="stat">
+              <span class="num">100%</span>
+              <span class="label">Amor Envolvido</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-panel">
+      <div class="container">
+        <div class="steps-grid">
+          <div class="step-card hover-target reveal-up">
+            <div class="step-icon"><i class="fa-solid fa-camera-retro"></i></div>
+            <h4>1. O Click</h4>
+            <p class="muted">Capturamos a espontaneidade do momento com equipamento profissional analógico.</p>
+          </div>
+          <div class="step-card hover-target reveal-up" style="transition-delay: 0.1s;">
+            <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h4>2. A Magia</h4>
+            <p class="muted">A foto sai da câmera em branco e se revela em minutos nas mãos dos convidados.</p>
+          </div>
+          <div class="step-card hover-target reveal-up" style="transition-delay: 0.2s;">
+            <div class="step-icon"><i class="fa-solid fa-heart"></i></div>
+            <h4>3. A Lembrança</h4>
+            <p class="muted">Uma recordação física, única e datada, para guardar na carteira ou no mural.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section bg-darker">
+      <div class="container slim">
+        <div class="section-header text-center mb-5 reveal-up">
+          <span class="section-tag">Ficou alguma dúvida?</span>
+          <h2>Perguntas Frequentes</h2>
+        </div>
+
+        <div class="faq-container reveal-up">
+          <div class="faq-item">
+            <button class="faq-question hover-target" aria-expanded="false">Vocês entregam as fotos no formato digital também? <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>Sim! Nosso foco principal é a foto física entregue na hora, mas também digitalizamos em alta qualidade todas as fotos para você guardar no celular.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question hover-target" aria-expanded="false">Como funciona a contagem das fotos no evento? <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>Nossos pacotes são baseados na quantidade de filmes (poses) que você contrata. Oferecemos pacotes iniciais a partir de 50 fotos instantâneas.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question hover-target" aria-expanded="false">Vocês atendem fora da cidade? <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq-answer">
+              <p>Sim! Nossa base é no Rio de Janeiro, mas temos disponibilidade para viajar. Consulte-nos sobre as taxas de deslocamento no orçamento.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="orcamento" class="section">
+      <div class="container slim text-center">
+        <div class="section-header mb-5 reveal-up">
+          <span class="section-tag">Vamos Conversar</span>
+          <h2>Solicite seu Orçamento</h2>
+          <p class="mt-3 text-muted">Preencha os dados e seja direcionado para o nosso WhatsApp com um pedido personalizado.</p>
+        </div>
+        
+      <form id="wa-form" class="custom-form text-left reveal-up">
+          <div class="form-group">
+            <label for="evento">Qual o tipo de evento?</label>
+            <div class="select-wrapper">
+              <select id="evento" required>
+                <option value="" disabled selected>Selecione...</option>
+                <option value="Casamento / Mini Wedding">Casamento / Mini Wedding</option>
+                <option value="Ensaio Fotográfico">Ensaio Fotográfico</option>
+                <option value="Aniversário / 15 Anos">Aniversário / 15 Anos</option>
+                <option value="Evento Corporativo">Evento Corporativo</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="data">Para quando é?</label>
+            <input type="date" id="data" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="horario">Qual o horário de início?</label>
+            <input type="time" id="horario" required>
+          </div>
+
+          <div class="form-group">
+            <label for="local">Onde vai ser? (Cidade/Bairro)</label>
+            <input type="text" id="local" placeholder="Ex: Nova Iguaçu, RJ" required>
+          </div>
+          
+          <button type="submit" class="btn-primary w-100 hover-target mt-4">
+            <span><i class="fab fa-whatsapp"></i> Receber Proposta no WhatsApp</span>
+            <div class="liquid"></div>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer id="contact" class="footer">
+      <div class="container">
+        <div class="footer-content text-center reveal-up">
+          <h2 class="footer-title text-serif">Vamos eternizar o seu dia?</h2>
+          <p class="footer-sub">Agenda aberta para 2026</p>
+
+          <div class="footer-socials mt-5">
+            <a href="#" class="social-link hover-target" aria-label="Nosso Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+            <a href="#" class="social-link hover-target" aria-label="Enviar Email"><i class="far fa-envelope"></i> Email</a>
+          </div>
+
+          <div class="copyright mt-5">
+            <p>© 2026 Instantes com Amor. Feito com paixão.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <div id="lightbox" class="lightbox">
+    <div class="lb-backdrop"></div>
+    <div class="lb-container">
+      <img id="lb-img" src="" alt="Foto Ampliada">
+      <h4 id="lb-caption" class="handwritten"></h4>
+    </div>
+    <button class="lb-close hover-target" aria-label="Fechar ampliação"><i class="fa-solid fa-times"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
